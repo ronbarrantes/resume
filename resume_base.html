@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ron Barrantes Resume</title>
+    <style>
+      :root {
+        --ink: #111;
+        --link: #0645bd;
+        --page-width: 8.5in;
+        --page-height: 11in;
+        --page-pad-x: 0.96in;
+        --page-pad-top: 0.78in;
+        --page-pad-bottom: 0.54in;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: #f1f1f1;
+        font-family: Calibri, "Segoe UI", Arial, sans-serif;
+        font-size: 10.5pt;
+        line-height: 1.2;
+      }
+
+      body {
+        padding: 24px 0;
+      }
+
+      .page {
+        width: var(--page-width);
+        min-height: var(--page-height);
+        margin: 0 auto 24px;
+        padding: var(--page-pad-top) var(--page-pad-x) var(--page-pad-bottom);
+        background: #fff;
+        box-shadow: 0 0 12px rgba(0, 0, 0, 0.18);
+        page-break-after: always;
+        break-after: page;
+      }
+
+      .page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      header {
+        text-align: center;
+        border-bottom: 1px solid #777;
+        margin: 0 0 0.08in;
+        padding-bottom: 0.13in;
+      }
+
+      h1 {
+        margin: 0 0 0.07in;
+        font-size: 19.5pt;
+        line-height: 1;
+        font-weight: 700;
+      }
+
+      .contact {
+        font-size: 10.5pt;
+        line-height: 1.2;
+      }
+
+      a {
+        color: var(--link);
+        text-decoration: underline;
+      }
+
+      p {
+        margin: 0 0 0.15in;
+      }
+
+      .summary {
+        margin-bottom: 0.22in;
+      }
+
+      h2 {
+        margin: 0.15in 0 0.05in;
+        font-size: 12.4pt;
+        line-height: 1.1;
+        font-weight: 700;
+        text-decoration: underline;
+      }
+
+      h3 {
+        margin: 0.15in 0 0.05in;
+        font-size: 11.25pt;
+        line-height: 1.15;
+        font-weight: 700;
+      }
+
+      h2 + h3 {
+        margin-top: 0.08in;
+      }
+
+      ul {
+        margin: 0 0 0.15in;
+        padding-left: 0.25in;
+      }
+
+      li {
+        margin: 0 0 0.02in;
+        padding-left: 0.05in;
+      }
+
+      li::marker {
+        font-size: 0.82em;
+      }
+
+      .skills {
+        margin-bottom: 0.04in;
+      }
+
+      .skills p {
+        margin-bottom: 0.035in;
+      }
+
+      .education h3 {
+        margin-bottom: 0.06in;
+      }
+
+      .education {
+        margin-top: 0.08in;
+      }
+
+      .education p {
+        margin-bottom: 0.06in;
+      }
+
+      @page {
+        size: letter;
+        margin: 0;
+      }
+
+      @media print {
+        html,
+        body {
+          width: var(--page-width);
+          background: #fff;
+          font-size: 10.5pt;
+        }
+
+        body {
+          padding: 0;
+        }
+
+        .page {
+          width: var(--page-width);
+          min-height: var(--page-height);
+          margin: 0;
+          box-shadow: none;
+        }
+
+        a {
+          color: var(--link);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="page">
+        <header>
+          <h1>Ron Barrantes</h1>
+          <div class="contact">
+            704.450.4997 |
+            <a href="mailto:ronbarrantes@gmail.com">ronbarrantes@gmail.com</a> |
+            <a href="https://www.linkedin.com/in/ronbarrantes">LinkedIn</a> |
+            <a href="https://github.com/ronbarrantes">GitHub</a> |
+            <a href="https://ronb.co">ronb.co</a>
+          </div>
+        </header>
+
+        <p class="summary">
+          <strong>Software Engineer</strong> with
+          <em>7+ years of professional React.js and TypeScript experience</em>
+          and <em>10+ years building web applications</em> with HTML, CSS, and
+          JavaScript. Experienced in building full-stack product features,
+          internal dashboards, developer tooling, and modernized frontend
+          systems across startup and enterprise environments. Known for a
+          practical, user-focused approach to complex workflows, with an
+          emphasis on maintainable code and clear collaboration.
+        </p>
+
+        <h2>SELECTED IMPACT</h2>
+        <ul>
+          <li>
+            Built React.js and TypeScript applications for internal operations,
+            SaaS products, and customer-facing workflows across VR, education
+            technology, recruiting, and Microsoft Azure.
+          </li>
+          <li>
+            Delivered a VR operations dashboard for Virewirx that centralized
+            device management, real-time status visibility, configuration
+            workflows, and local debugging tools.
+          </li>
+          <li>
+            Helped create and launch the VeroSkills platform from early
+            development through active customer usage, contributing across
+            student, recruiter, and business workflows.
+          </li>
+          <li>
+            Improved VeroSkills recruiting tools by optimizing internal job
+            search, pipeline organization, and candidate management features
+            used by recruiters and business customers.
+          </li>
+          <li>
+            Expanded developer tooling and editor capabilities by adding
+            multi-language support and building JavaScript/TypeScript parsers
+            for SQL-focused learning workflows.
+          </li>
+          <li>
+            Created and migrated 50+ end-to-end and integration tests for
+            Microsoft Azure portal experiences, including Compute, Service
+            Fabric, and Containers.
+          </li>
+        </ul>
+
+        <h2>TECHNICAL SKILLS</h2>
+        <div class="skills">
+          <p>
+            <strong>Frontend:</strong> React.js, Next.js, TypeScript,
+            JavaScript, HTML, CSS, SASS, Tailwind CSS
+          </p>
+          <p>
+            <strong>Backend:</strong> Node.js, Express.js, Python, REST APIs,
+            Golang
+          </p>
+          <p><strong>Databases:</strong> PostgreSQL, MySQL, MongoDB</p>
+          <p>
+            <strong>Testing &amp; Tools:</strong> Jest, Mocha.js, Git, GitHub,
+            Jira, Linux, Figma, AI Agents
+          </p>
+        </div>
+
+        <h2>PROJECTS</h2>
+        <h3>
+          <a href="https://paperkoi.com">PaperKoi</a>, Davidson, NC | 4/2026 -
+          Present
+        </h3>
+        <ul>
+          <li>
+            Built a full-stack SaaS workflow for bookkeeping and accounting
+            teams to create structured client document requests, track missing
+            items, and collect uploads through a client-facing portal.
+          </li>
+          <li>
+            Implemented an operator dashboard, checklist templates, request
+            status tracking, magic-link uploads, archive downloads, and
+            firm-scoped access using Next.js, React, TypeScript, Convex, Clerk,
+            and Tailwind CSS.
+          </li>
+          <li>
+            Created reusable request and checklist flows that support recurring
+            workflows such as monthly bookkeeping, tax preparation, onboarding,
+            and ad hoc document collection.
+          </li>
+          <li>
+            Designed the data model, authorization flow, validation, access
+            controls, rate limits, and tests for multi-firm workspaces, public
+            request links, and secure document storage.
+          </li>
+        </ul>
+
+        <h3>Internal QA Workflow Browser Extensions | 1/2026 - 3/2026</h3>
+        <ul>
+          <li>
+            Built a Chrome/Edge location visibility extension for QA associates
+            across four shifts, supporting workflows for roughly 100 employees
+            by rendering grouped location tables, highlighting priority work,
+            removing duplicate entries, and showing areas needing fixes and
+            upcoming cut times at a glance.
+          </li>
+          <li>
+            Built a customizable QA reporting extension that generates
+            standardized statements from configurable Markdown templates, with
+            reusable categories, editable templates, local storage, and
+            copy-to-clipboard workflows.
+          </li>
+        </ul>
+      </section>
+
+      <section class="page">
+        <h2>PROFESSIONAL WORK EXPERIENCE</h2>
+
+        <h3>UI Engineer - (Contractor)</h3>
+        <p>
+          <a href="https://virewirx.com">Virewirx</a>, San Diego, CA | 9/2023 -
+          10/2024
+        </p>
+        <ul>
+          <li>
+            Designed and built a
+            <strong>React.js/TypeScript dashboard</strong> for Virewirx's
+            internal VR operations tool, giving operators one place to manage
+            headsets, computer servers, VR applications, and real-time device
+            status.
+          </li>
+          <li>
+            Developed a <strong>Python-based configuration server</strong> that
+            generated device-specific settings for VR headsets and servers,
+            reducing the need for manual configuration changes.
+          </li>
+          <li>
+            Built a <strong>Node.js/TypeScript logging server</strong> that
+            captured info and error logs from the dashboard locally, giving the
+            team better visibility into issues during testing and live VR
+            sessions.
+          </li>
+          <li>
+            Identified and resolved bugs across the internal toolchain,
+            improving reliability for multi-user VR experiences.
+          </li>
+        </ul>
+
+        <h3>Staff Software Engineer</h3>
+        <p>
+          <a href="https://veroskills.com">VeroSkills</a>, Birmingham, AL |
+          6/2022 - 6/2023
+        </p>
+        <ul>
+          <li>
+            Contributed to the
+            <strong>creation, launch, and maintenance</strong> of the
+            <strong>VeroSkills platform</strong>, supporting learning,
+            recruiting, and hiring workflows from early development through
+            active customer usage.
+          </li>
+          <li>
+            Developed <strong>API routes</strong> and
+            <strong>cron jobs</strong> in a Next.js, React.js, and
+            TypeScript/JavaScript codebase to support backend and scheduled
+            workflows.
+          </li>
+          <li>
+            Improved recruiter and student workflows, including internal job
+            search, pipeline organization, text editor capabilities, and
+            learning platform features.
+          </li>
+          <li>
+            <strong>Coached and mentored</strong> coworkers on platform features
+            and coding practices, helping improve code quality and shared
+            product understanding across the team.
+          </li>
+        </ul>
+
+        <h3>Software Development Engineer - (Contractor)</h3>
+        <p>
+          <a href="https://azure.microsoft.com">Microsoft Azure</a>, Redmond, WA
+          | 3/2022 - 6/2022
+        </p>
+        <ul>
+          <li>
+            Migrated multiple
+            <strong>Azure pages</strong> from
+            <strong>Knockout.js to React.js</strong>, using
+            <strong>Fluent UI</strong> to modernize portal experiences with
+            consistent styling and component patterns.
+          </li>
+          <li>
+            Developed
+            <strong>reusable components, classes, and utilities</strong> for
+            SaaS blades, improving maintainability across React.js and
+            JavaScript portal work.
+          </li>
+          <li>
+            Wrote <strong>unit tests</strong> and validated
+            <strong>localization and accessibility compliance</strong> for
+            TypeScript and JavaScript features.
+          </li>
+          <li>
+            Contributed implementation feedback during feature planning, helping
+            align Azure portal updates with usability, accessibility, and
+            localization requirements.
+          </li>
+        </ul>
+
+        <h3>Software Development Engineer - (Contractor)</h3>
+        <p>
+          <a href="https://azure.microsoft.com">Microsoft Azure</a>, Redmond, WA
+          | 4/2020 - 1/2021
+        </p>
+        <ul>
+          <li>
+            Contributed to
+            <strong
+              >Azure's initial migration from Knockout.js to React.js</strong
+            >, helping modernize internal portal tools and user interfaces.
+          </li>
+          <li>
+            Created and migrated multiple
+            <strong>end-to-end and integration tests</strong> for Compute,
+            Service Fabric, and Containers using TypeScript/JavaScript,
+            improving coverage for key Azure portal workflows.
+          </li>
+          <li>
+            Helped maintain and expand <strong>PortalFX</strong>, Azure's
+            internal library of testing blades, controllers, and components used
+            by portal teams.
+          </li>
+          <li>
+            Collaborated with teammates on
+            <strong
+              >test planning, best practices, and continuous
+              improvements</strong
+            >
+            to strengthen test reliability and regression coverage.
+          </li>
+          <li>
+            <strong>Mentored coworkers</strong> on best practices and
+            performance optimizations across the stack, supporting stronger
+            development habits and team efficiency.
+          </li>
+        </ul>
+      </section>
+
+      <section class="page">
+        <h3>Software Developer Intern</h3>
+        <p>
+          <a href="https://www.protaventures.com">ProtaLabs</a>, Chicago, IL |
+          9/2018 - 4/2019
+        </p>
+        <ul>
+          <li>
+            Contributed to <strong>"Quoted,"</strong> a family-focused social
+            media application, building features across
+            <strong
+              >React.js, React Native, Redux, JavaScript, Ruby on Rails, and
+              PostgreSQL</strong
+            >.
+          </li>
+          <li>
+            Added <strong>unit tests</strong> for application features to
+            protect core behavior and reduce regressions during active
+            development.
+          </li>
+        </ul>
+        <section class="education">
+          <h2>EDUCATION AND PROFESSIONAL DEVELOPMENT</h2>
+
+          <h3>
+            Certificate in Advanced Software Development in Full-Stack
+            JavaScript
+          </h3>
+          <p>CodeFellows, Seattle, WA</p>
+          <p>11/2017</p>
+
+          <h3>Associate Degree in Digital Media (Honors)</h3>
+          <p>Asheville-Buncombe Technical Community College, Asheville, NC</p>
+          <p>5/2011</p>
+
+          <h3>Associate Degree in Applied Science</h3>
+          <p>Mitchell Community College, Statesville, NC</p>
+          <p><em>Academic Award of Excellence in Web Technology</em></p>
+          <p>5/2007</p>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
